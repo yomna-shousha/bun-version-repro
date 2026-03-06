@@ -1,0 +1,11 @@
+{
+  "name": "bun-version-repro",
+  "private": true,
+  "engines": {
+    "node": ">= 20"
+  },
+  "packageManager": "bun@1.2.17",
+  "workspaces": [
+    "apps/*"
+  ]
+}
